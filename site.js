@@ -41,6 +41,10 @@ tudo();
 
 // Antes do primeiro lançamento o arquivo ainda não existe: o botão avisa em vez de abrir uma página de erro.
 if (location.hostname.endsWith('github.io')) fetch('https://api.github.com/repos/rfcalderaro/mythic-era/releases/latest').then(r => {
+  if (r.ok) return r.json().then(d => {      // o jogo pode subir em .zip (abre em qualquer Windows) ou .rar
+    const a = ['MythicEra.zip', 'MythicEra.rar'].map(n => d.assets.find(x => x.name === n)).find(Boolean);
+    if (a) document.querySelectorAll('.baixa').forEach(b => { b.href = a.browser_download_url; });
+  });
   if (r.status !== 404) return;
   document.querySelectorAll('.baixa').forEach(b => {
     b.removeAttribute('href'); b.classList.add('breve');
