@@ -63,6 +63,8 @@ dt{color:var(--calmo);font-weight:700}dd{margin:0;line-height:1.4}dd b{display:b
 .topo{display:flex;justify-content:space-between;align-items:end;padding-inline:max(5vw,16px,calc(50vw - 620px))}
 .topo span{display:flex;gap:8px}
 .topo button{width:52px;height:52px;font-size:30px;line-height:1;background:none;border:2px solid var(--ouro);color:var(--ouro)}
+.filme{max-width:1240px;margin:0 auto 44px;padding:0 max(5vw,16px)}.filme video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#030c14}
+@media(min-width:1378px){.filme{padding:0}}
 #fotos{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px max(5vw,16px,calc(50vw - 620px)) 14px;scroll-padding-inline:max(5vw,16px,calc(50vw - 620px));scrollbar-color:var(--claro) transparent}
 #fotos figure{flex:0 0 min(86vw,940px);margin:0;scroll-snap-align:start}
 #fotos button{padding:0;border:0;background:none;display:block;width:100%}

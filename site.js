@@ -21,6 +21,8 @@ function tudo() {
   $('#b-pt').setAttribute('aria-pressed', !l); $('#b-en').setAttribute('aria-pressed', !!l);
   lista(); ficha();
   $('#lista').innerHTML = ARENAS.map(a => `<article><img src="img/a/${a.id}.webp" width="640" height="480" loading="lazy" alt=""><h3>${a.nome[l]}</h3><p>${a.texto[l]}.</p></article>`).join('');
+  const v = $('#trailer'), arq = `video/trailer-${raiz.lang}.mp4`;
+  if (v.getAttribute('src') !== arq) { v.src = arq; v.setAttribute('aria-label', ['Trailer do jogo', 'Game trailer'][l]); }
   const x = $('#fotos').scrollLeft;
   $('#fotos').innerHTML = FOTOS.map(f => `<figure><button type="button" data-f="${f.arq}"><img src="img/f/${f.arq}" width="1600" height="900" loading="lazy" alt="${f.nome[l]}"></button><figcaption>${f.nome[l]}</figcaption></figure>`).join('');
   $('#fotos').scrollLeft = x;
