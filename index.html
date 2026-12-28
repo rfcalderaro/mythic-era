@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mythic Era</title>
+<meta name="claude:search" content="Website of Mythic Era, a free 3D PC game with 100 heroes from myth and legend. Visitors look at screenshots, browse every hero and arena, read how rubies and VIP work, and download the game for Windows. Deep blue, gold and wine red, in Portuguese and English.">
+<meta name="description" content="Jogo 3D grátis para PC. 100 heróis de mitos e lendas, masmorras em grupo, 12 arenas vivas e bosses mundiais.">
+<meta property="og:title" content="Mythic Era">
+<meta property="og:description" content="100 heróis de mitos e lendas, masmorras em grupo e 12 arenas vivas. Grátis para PC.">
+<meta property="og:image" content="https://rfcalderaro.github.io/mythic-era/img/capa.jpg">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="estilo.css">
+<script>try{var l=localStorage.lingua||(/^pt/i.test(navigator.language)?'pt':'en')}catch(e){l='pt'}document.documentElement.lang=l</script>
+</head>
+<body>
+<header>
+<nav aria-label="Mythic Era">
+<a href="#herois"><i lang="pt">Heróis</i><i lang="en">Heroes</i></a>
+<a href="#galeria"><i lang="pt">Galeria</i><i lang="en">Gallery</i></a>
+<a href="#arenas">Arenas</a>
+<a href="#vip">VIP</a>
+<a href="#novidades"><i lang="pt">Novidades</i><i lang="en">News</i></a>
+<a href="#instalar"><i lang="pt">Instalar</i><i lang="en">Install</i></a>
+<span class="lingua"><button id="b-pt" type="button">PT</button><button id="b-en" type="button">EN</button></span>
+</nav>
+<div class="capa">
+<img class="arte" src="img/arte.jpg" width="1920" height="620" alt="Anubis, Minotauro, Zeus, Fênix, Medusa, Dragão e Ares">
+<div class="abre">
+<h1><img src="img/titulo.png" width="1210" height="153" alt="Mythic Era"></h1>
+<p class="chama"><i lang="pt">Cem heróis de mitos, lendas e contos entram na mesma arena.</i><i lang="en">A hundred heroes from myth, legend and fairy tale enter the same arena.</i></p>
+<a class="baixa" href="https://github.com/rfcalderaro/mythic-era/releases/latest/download/MythicEra.zip"><b><i lang="pt">Baixar grátis para Windows</i><i lang="en">Download free for Windows</i></b><small><i lang="pt">Versão 4.9.1, 950 MB, em português e inglês</i><i lang="en">Version 4.9.1, 950 MB, in English and Portuguese</i></small></a>
+</div>
+</div>
+</header>
+<main>
+<section class="modos">
+<article><img src="img/quest.jpg" width="1600" height="900" loading="lazy" alt=""><div><h2><i lang="pt">Masmorras em grupo</i><i lang="en">Party dungeons</i></h2>
+<p><i lang="pt">Cinco heróis atravessam 12 masmorras, com jogadores online ou com a IA nas vagas livres. O grupo luta sozinho e continua até com o jogo fechado. Suas skills aceleram tudo.</i><i lang="en">Five heroes cross 12 dungeons, with online players or AI in the open spots. The party fights on its own and keeps going even with the game closed. Your skills speed everything up.</i></p></div></article>
+<article><img src="img/luta.jpg" width="1600" height="900" loading="lazy" alt=""><div><h2><i lang="pt">Batalhas em tempo real</i><i lang="en">Real-time battles</i></h2>
+<p><i lang="pt">Terceira pessoa, três skills, uma ultimate e um avanço para escapar por pouco. Lute 1x1, 2x2 ou 4x4 contra a IA, ou chame um amigo para dividir a tela.</i><i lang="en">Third person, three skills, one ultimate and a dash to escape by a hair. Fight 1v1, 2v2 or 4v4 against the AI, or bring a friend to split the screen.</i></p></div></article>
+<article><img src="img/boss.jpg" width="1600" height="900" loading="lazy" alt=""><div><h2><i lang="pt">Bosses mundiais</i><i lang="en">World bosses</i></h2>
+<p><i lang="pt">A cada meia hora um gigante aparece para todo mundo, e só fica cinco minutos.</i><i lang="en">Every half hour a giant shows up for everyone, and it stays for only five minutes.</i></p></div></article>
+</section>
+
+<section id="herois">
+<h2><i lang="pt">Escolha um dos 100 heróis</i><i lang="en">Pick one of the 100 heroes</i></h2>
+<p><i lang="pt">Você começa com Hércules, Merlin, Da Vinci e Wukong. Cada evolução leva a outro herói, do tier 0 ao 7, e cada um tem skills, passiva e uma árvore de 50 talentos só dele.</i><i lang="en">You start with Hercules, Merlin, Da Vinci and Sun Wukong. Each evolution leads to another hero, from tier 0 to 7, and every one has its own skills, passive and 50-talent tree.</i></p>
+<div class="vitrine">
+<div id="ficha" aria-live="polite"></div>
+<div>
+<div class="filtros" id="filtros"></div>
+<div id="todos"></div>
+</div>
+</div>
+</section>
+
+<section id="galeria">
+<div class="topo"><h2><i lang="pt">Galeria</i><i lang="en">Gallery</i></h2><span><button type="button" id="antes" aria-label="Anterior / Previous">‹</button><button type="button" id="depois" aria-label="Próxima / Next">›</button></span></div>
+<div id="fotos" tabindex="0"></div>
+</section>
+
+<section id="arenas">
+<h2><i lang="pt">Doze arenas que também lutam</i><i lang="en">Twelve arenas that fight too</i></h2>
+<div id="lista"></div>
+</section>
+
+<section id="vip">
+<div><h2><i lang="pt">O jogo é grátis. O VIP é por dia.</i><i lang="en">The game is free. VIP is by the day.</i></h2>
+<p><i lang="pt">Um rubi vale um dia de VIP. Você compra os rubis dentro do jogo, com Pix ou cartão pelo Mercado Pago, e usa quando quiser.</i><i lang="en">One ruby is one day of VIP. You buy rubies inside the game, with Pix or card through Mercado Pago, and use them whenever you like.</i></p>
+</div>
+<ul class="precos">
+<li><strong><i lang="pt">Fica com você</i><i lang="en">Yours to keep</i></strong><i lang="pt">A armadura Regalia da Aurora, que melhora os atributos, e 50 Pedras de XP, no primeiro VIP.</i><i lang="en">The Aurora Regalia armor, which improves your stats, and 50 XP Stones, with your first VIP.</i></li>
+<li><strong><i lang="pt">Enquanto o VIP durar</i><i lang="en">While VIP lasts</i></strong><i lang="pt">A aura, a moldura e o título.</i><i lang="en">The aura, the frame and the title.</i></li>
+</ul>
+</section>
+
+<section id="novidades">
+<h2><i lang="pt">O que mudou</i><i lang="en">What's new</i></h2>
+<details open><summary><i lang="pt">Versão</i><i lang="en">Version</i> 4.9.1</summary><ul lang="pt"><li>Sherlock Holmes, Cavaleiro Sem Cabeça, Golem e Dom Quixote causam menos dano.</li><li>Rá, Centauro, Mogli, Dragão de Fogo e Afrodite causam mais dano.</li><li>Golem: a chance de ganhar Escudo caiu de 19% para 12%.</li><li>Centauro: o avanço agora causa 35% mais dano, antes eram 14%.</li><li>O nome do Lobisomem foi corrigido.</li></ul><ul lang="en"><li>Sherlock Holmes, Headless Horseman, Golem and Don Quixote deal less damage.</li><li>Ra, Centaur, Mowgli, Fire Dragon and Aphrodite deal more damage.</li><li>Golem: the chance to gain Shield went from 19% to 12%.</li><li>Centaur: the dash now deals 35% more damage, up from 14%.</li><li>Fixed the Werewolf&#x27;s name in Portuguese.</li></ul></details>
+<details><summary><i lang="pt">Versão</i><i lang="en">Version</i> 4.9</summary><ul lang="pt"><li>Os rubis chegaram: 1 rubi vale 1 dia de VIP, com Pix ou cartão, na aba VIP.</li><li>Esta tela de novidades, com tudo que mudou em cada versão.</li><li>O jogo avisa quando sai uma versão nova.</li><li>Relatar um problema, em Ajustes: escreva e envie de dentro do jogo.</li><li>O site do jogo, com heróis, arenas e galeria.</li></ul><ul lang="en"><li>Rubies are here: 1 ruby is 1 day of VIP, with Pix or card, in the VIP tab.</li><li>This news screen, with everything that changed in each version.</li><li>The game tells you when a new version is out.</li><li>Report a problem, in Settings: write and send it from inside the game.</li><li>The game&#x27;s website, with heroes, arenas and a gallery.</li></ul></details>
+<details><summary><i lang="pt">Versão</i><i lang="en">Version</i> 4.7</summary><ul lang="pt"><li>Dojo: samurais fantasmas cruzam a arena, e a katana dá 3 golpes muito fortes.</li><li>Torre do Feiticeiro: raios giratórios e uma runa que recarrega as skills.</li><li>Laboratório: paredes de raio entre as bobinas.</li><li>Biblioteca: as estantes andam. Oficina: prensas mais fortes, que atordoam.</li><li>Submundo: o fogo fecha a arena, com mais zumbis. Floresta: poças maiores.</li><li>12 heróis passaram a lutar de perto, de acordo com a arma deles.</li><li>Mosqueteiros e Três Porquinhos com roupas de cores diferentes.</li><li>Quem perde a luta cai no chão.</li><li>Cópias do progresso: uma a cada 10 minutos e uma por dia, com volta automática.</li><li>Todas as teclas podem ser trocadas. V-Sync, limite de FPS e tremor da câmera nas opções.</li><li>Apagar a conta pelo próprio jogo, além de créditos e privacidade.</li><li>O jogo não gasta mais memória com o passar das horas.</li></ul><ul lang="en"><li>Dojo: ghost samurai cross the arena, and the katana gives 3 very strong hits.</li><li>Sorcerer&#x27;s Tower: spinning beams and a rune that resets your skills.</li><li>Laboratory: lightning walls between the coils.</li><li>Library: the shelves move. Workshop: stronger presses that stun.</li><li>Underworld: fire closes the arena, with more zombies. Forest: bigger pools.</li><li>12 heroes now fight up close, to match their weapons.</li><li>Musketeers and Three Little Pigs in different colors.</li><li>Whoever loses the fight falls to the ground.</li><li>Progress backups: one every 10 minutes and one a day, restored automatically.</li><li>Every key can be changed. V-Sync, FPS limit and camera shake in the options.</li><li>Delete your account inside the game, plus credits and privacy.</li><li>The game no longer uses more memory as hours go by.</li></ul></details>
+<details><summary><i lang="pt">Versão</i><i lang="en">Version</i> 4.6</summary><ul lang="pt"><li>Cada um dos 100 heróis tem a sua própria árvore de 50 talentos.</li><li>A maestria sobe com lutas: vitórias no PVP e nos guardiões dão pontos.</li><li>A IA usa talentos, com os mesmos pontos do seu herói.</li><li>Magias e perigos das arenas refeitos, com fogo, raio, gelo e água realistas.</li><li>Armaduras novas, que cobrem o corpo do herói.</li><li>Boss mundial: abre por 5 minutos a cada meia hora, com até 2 vitórias.</li><li>Abertura nova.</li></ul><ul lang="en"><li>Each of the 100 heroes has its own tree of 50 talents.</li><li>Mastery grows with fights: PVP and guardian wins give points.</li><li>The AI uses talents, with the same points as your hero.</li><li>Spells and arena hazards remade, with realistic fire, lightning, ice and water.</li><li>New armor that covers the hero&#x27;s body.</li><li>World boss: open for 5 minutes every half hour, with up to 2 wins.</li><li>New opening.</li></ul></details>
+</section>
+
+<section id="instalar">
+<h2><i lang="pt">Como instalar</i><i lang="en">How to install</i></h2>
+<ol>
+<li><i lang="pt"><b>Baixe</b> o arquivo e extraia o zip inteiro numa pasta.</i><i lang="en"><b>Download</b> the file and extract the whole zip into a folder.</i></li>
+<li><i lang="pt"><b>Abra</b> o MythicEra.exe. Se o Windows avisar que não conhece o programa, clique em "Mais informações" e em "Executar assim mesmo".</i><i lang="en"><b>Open</b> MythicEra.exe. If Windows says it doesn't recognize the app, click "More info" and then "Run anyway".</i></li>
+<li><i lang="pt"><b>PC mais antigo?</b> Abra o "MythicEra (PC fraco).bat", que usa gráficos mais leves.</i><i lang="en"><b>Older PC?</b> Open "MythicEra (PC fraco).bat", which uses lighter graphics.</i></li>
+</ol>
+<p><i lang="pt">Precisa de Windows 10 ou 11 de 64 bits e uns 2 GB livres. Funciona sem internet e aceita controle.</i><i lang="en">Needs 64-bit Windows 10 or 11 and about 2 GB free. Works offline and supports controllers.</i></p>
+<a class="baixa" href="https://github.com/rfcalderaro/mythic-era/releases/latest/download/MythicEra.zip"><b><i lang="pt">Baixar Mythic Era</i><i lang="en">Download Mythic Era</i></b></a>
+</section>
+</main>
+<footer>
+<p>Mythic Era, 2026</p>
+<p><a href="compras.html"><i lang="pt">Compras</i><i lang="en">Purchases</i></a> <a href="privacidade.html"><i lang="pt">Privacidade</i><i lang="en">Privacy</i></a> <a href="https://github.com/rfcalderaro/mythic-era/issues"><i lang="pt">Contato e problemas</i><i lang="en">Contact and issues</i></a></p>
+<p><i lang="pt">Os modelos, ícones, músicas e textos foram feitos com ajuda de ferramentas de IA. Feito com Godot. Todos os créditos estão no jogo.</i><i lang="en">Models, icons, music and texts were made with the help of AI tools. Made with Godot. Full credits are inside the game.</i></p>
+</footer>
+<dialog id="zoom"><img id="grande" alt=""><button type="button" id="fecha" aria-label="Fechar / Close">×</button></dialog>
+<script src="dados.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
